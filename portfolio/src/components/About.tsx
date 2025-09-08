@@ -7,8 +7,8 @@ const experiences = [
     type: 'work',
     title: 'MERN Developer Intern',
     organization: 'CodTech IT Solutions',
-    location: 'Remote',
-    period: '2023',
+    location: 'Noida',
+    period: '2025',
     description: 'Worked as a MERN Developer Intern, contributing to full-stack projects, debugging issues, and developing reusable components using React, Node.js, Express, and MongoDB.',
     achievements: [
       'Built and optimized full-stack web applications',
@@ -21,7 +21,7 @@ const experiences = [
     title: 'Training Assistant (Intern)',
     organization: 'Jainemo Pvt. Ltd.',
     location: 'Remote',
-    period: '2022 - 2023',
+    period: '2024 - 2025',
     description: 'Worked on MERN stack projects, solved code errors, and supported team members in debugging. Assisted in Java and MERN stack related doubts while contributing to company projects.',
     achievements: [
       'Contributed to live MERN stack projects',
@@ -48,7 +48,7 @@ const experiences = [
     title: 'Higher Secondary (PCM + Computer Science)',
     organization: 'Kendriya Vidyalaya',
     location: 'New Delhi, India',
-    period: '2018 - 2020',
+    period: '2017',
     description: 'Focused on Mathematics, Computer Science, and logical problem-solving. Actively participated in coding competitions and hackathons.',
     achievements: [
       '75% aggregate in CBSE Board',
